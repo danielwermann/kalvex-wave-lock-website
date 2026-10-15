@@ -1,6 +1,6 @@
 # KALVEX SYSTEMS | WAVELOCK
 
-Website institucional multilíngue em Next.js App Router, TypeScript e CSS. A aplicação apresenta WAVELOCK como produto da KALVEX SYSTEMS, com conteúdo em português brasileiro, inglês e espanhol.
+Website institucional multilíngue em Next.js App Router, TypeScript e CSS. A aplicação apresenta WAVELOCK como solução da KALVEX SYSTEMS para isolamento RF de dispositivos móveis em fluxos de perícia digital, com foco no apoio à preservação de evidências e aos procedimentos da cadeia de custódia. O site está disponível em português brasileiro, inglês e espanhol. A cadeia de custódia também exige protocolos e registros mantidos pela organização responsável.
 
 ## Requisitos
 
@@ -42,7 +42,7 @@ O formulário apresenta campos, labels, validação nativa e aviso traduzido, ma
 
 ## Conteúdo e marca pendentes de validação
 
-- Confirmar e fornecer fotografias oficiais do WAVELOCK e direitos de uso. Os espaços atuais são placeholders; a ilustração de ondas é conceitual, não uma representação do produto.
+- As imagens fornecidas estão integradas em `public/images` (hero, frente, detalhe, interior, aplicação e social). Confirmar que cada detalhe visível corresponde à configuração comercial do WAVELOCK e que os direitos de publicação estão liberados.
 - Confirmar dimensões, peso, materiais, frequências, atenuação, dispositivos, condições operacionais e certificações antes de publicar valores.
 - Validar aplicações e linguagem técnica do produto com a equipe responsável.
 - Revisar os logotipos vetoriais provisórios antes de tratá-los como identidade oficial aprovada.
@@ -50,7 +50,7 @@ O formulário apresenta campos, labels, validação nativa e aviso traduzido, ma
 
 ## Manutenção
 
-As traduções e slugs estão em `src/lib/content.ts`. Componentes ficam em `src/components`; estilos globais em `src/app/globals.css`; SVGs editáveis em `public/brand`, ícone em `public/icons` e recurso social em `public/images`. Substitua os placeholders mantendo texto alternativo traduzido e proporções reservadas. Os links de idioma preservam a seção equivalente. Não inserir dados técnicos sem validação.
+As traduções e slugs estão em `src/lib/content.ts`. Componentes ficam em `src/components`; estilos globais em `src/app/globals.css` e `src/app/product-media.css`; SVGs editáveis em `public/brand`, ícone em `public/icons` e imagens do produto em `public/images`. Mantenha textos alternativos traduzidos e proporções reservadas ao substituir imagens. Os links de idioma preservam a seção equivalente. Não inserir dados técnicos sem validação.
 
 ## Verificações executadas
 
