@@ -1,5 +1,5 @@
 {
-  "name": "kalvex-systems-wavelock",
+  "name": "kalvex-site",
   "version": "1.0.0",
   "private": true,
   "scripts": {
@@ -10,7 +10,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "next": "^16.4.1",
+    "next": "^16.5.1",
     "react": "19.1.1",
     "react-dom": "19.1.1"
   },

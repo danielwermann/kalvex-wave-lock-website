@@ -1,3 +1,16 @@
 import type { NextConfig } from "next";
-const nextConfig: NextConfig = { poweredByHeader: false };
+
+// Endereços do site antigo (WaveLock, em três idiomas) voltam para a página inicial.
+const legacy = ["/pt-br", "/en", "/es"];
+
+const nextConfig: NextConfig = {
+  poweredByHeader: false,
+  async redirects() {
+    return legacy.flatMap(prefix => [
+      { source: prefix, destination: "/", permanent: true },
+      { source: `${prefix}/:path*`, destination: "/", permanent: true },
+    ]);
+  },
+};
+
 export default nextConfig;
